@@ -1,6 +1,6 @@
 # Welcome to the Firebotpy wiki!
 ## Create a connection
-Firebot must be connected in order to connect to the API. To create a connection you need to assigned a variable and use the Firebot class.
+Firebot must be running in order to connect to the API. Firebot must also be running locally. To create a connection you need to assigned a variable and use the Firebot class.
 Example
 ```
 from firebotpy import firebot
@@ -87,3 +87,23 @@ api.set_currency(currency, amount, username)
 currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps <br>
 amount = The amount that you want to add to that currency <br>
 username = The username you want to add it to <br>
+
+### Celebration
+```
+api.celebration(celebrationtype, celebrationtime)
+```
+celebrationtype = This is either Fireworks or Confetti <br>
+celebrationtime = The length that you want the celebration to play <br>
+
+### Chat Feed Alert
+```
+api.chat_feed_alert("Your Message Here")
+```
+Sends a message to your chat feed alert
+
+### Set Count
+```
+api.set_counter(countername, value)
+```
+countername = The counter that you want to set the value of. Must be spelled exactly how it is in Firebot, to include caps
+value = The value you want to set the counter to

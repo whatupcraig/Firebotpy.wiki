@@ -17,3 +17,15 @@ To test the connection use the get_status() function.
 status = api.get_status()
 ```
 It will return the connection status of Firebot
+
+### Send a chat message from the bot account
+```
+api.bot_chat("Your message here")
+```
+This will send a message in your chat from your bot account
+
+### Send a chat message from the streamer account
+```
+api.streamer_chat("Your message here")
+```
+This will send a message in your chat from your streamer account

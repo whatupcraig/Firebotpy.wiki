@@ -10,3 +10,5 @@ api = firebot.Firebot(f"C:/Users/user/AppData/Roaming/",
 The first positional argument is the main directory where Firebot is installed. This is used to access the JSON files where data such as currency ID's, timer ID's, role ID's and counter ID's are stored. 
 
 The second positional argument is the base api url. 
+
+### Test the connection

@@ -84,6 +84,6 @@ username = The username you want to add it to <br>
 ```
 api.set_currency(currency, amount, username)
 ```
-currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps
-amount = The amount that you want to add to that currency
-username = The username you want to add it to
+currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps <br>
+amount = The amount that you want to add to that currency <br>
+username = The username you want to add it to <br>

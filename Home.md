@@ -63,3 +63,27 @@ api.customvariable(varname, vardata, duration)
 varname = The custom varaiable name that you want to create or change
 vardata = The data
 duration = Set the duration for the variable to remain active in Firebot. Default is 0 which never expires. 
+
+### Add Currency
+```
+api.add_currency(currency, amount, username)
+```
+currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps
+amount = The amount that you want to add to that currency
+username = The username you want to add it to
+
+### Subtract Currency
+```
+api.subtract_currency(currency, amount, username)
+```
+currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps
+amount = The amount that you want to add to that currency
+username = The username you want to add it to
+
+### Set Currency
+```
+api.set_currency(currency, amount, username)
+```
+currency = The currency name. Must be exactly how it is spelled in Firebot, to include caps
+amount = The amount that you want to add to that currency
+username = The username you want to add it to

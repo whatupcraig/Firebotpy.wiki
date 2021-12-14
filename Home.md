@@ -36,3 +36,9 @@ api.whisper_chatbot(username, chatmessage)
 ```
 username = The username you want to send a message to <br>
 chatmessage= The message you want to send
+
+### Send a whisper message from the streamer account
+api.whisper_chatstreamer(username, chatmessage)
+```
+username = The username you want to send a message to <br>
+chatmessage= The message you want to send

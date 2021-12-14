@@ -64,6 +64,8 @@ varname = The custom varaiable name that you want to create or change <br>
 vardata = The data <br>
 duration = Set the duration for the variable to remain active in Firebot. Default is 0 which never expires. <br>
 
+## Manage Currency
+
 ### Add Currency or a User
 ```
 api.add_currency(currency, amount, username)

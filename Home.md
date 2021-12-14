@@ -66,7 +66,7 @@ duration = Set the duration for the variable to remain active in Firebot. Defaul
 
 ## Manage Currency
 
-### Add Currency or a User
+### Add Currency to a User
 ```
 api.add_currency(currency, amount, username)
 ```
@@ -74,7 +74,7 @@ currency = The currency name. Must be exactly how it is spelled in Firebot, to i
 amount = The amount that you want to add to that currency <br>
 username = The username you want to add it to <br>
 
-### Subtract Currency for a User
+### Subtract Currency from a User
 ```
 api.subtract_currency(currency, amount, username)
 ```

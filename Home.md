@@ -1,6 +1,6 @@
 # Welcome to the Firebotpy wiki!
 ## Create a connection
-To create a connection you need to assigned a variable and use the Firebot class.
+Firebot must be connected in order to connect to the API. To create a connection you need to assigned a variable and use the Firebot class.
 Example
 ```
 from firebotpy import firebot
@@ -11,4 +11,9 @@ The first positional argument is the main directory where Firebot is installed. 
 
 The second positional argument is the base api url. 
 
-### Test the connection
+### Test the connection/Check status
+To test the connection use the get_status() function.
+```
+status = api.get_status()
+```
+It will return the connection status of Firebot

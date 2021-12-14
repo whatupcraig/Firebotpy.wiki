@@ -43,3 +43,23 @@ api.whisper_chatstreamer(username, chatmessage)
 ```
 username = The username you want to send a message to <br>
 chatmessage= The message you want to send
+
+### Enable all connections
+```
+api.enable_allconnections()
+```
+Will enable all connections in firebot
+
+### Disable all connections
+```
+api.disable_allconnections()
+```
+Will disable all connections in firebot
+
+### Define a Custom Variable
+```
+api.customvariable(varname, vardata, duration)
+```
+varname = The custom varaiable name that you want to create or change
+vardata = The data
+duration = Set the duration for the variable to remain active in Firebot. Default is 0 which never expires. 

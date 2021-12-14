@@ -64,7 +64,7 @@ varname = The custom varaiable name that you want to create or change <br>
 vardata = The data <br>
 duration = Set the duration for the variable to remain active in Firebot. Default is 0 which never expires. <br>
 
-### Add Currency
+### Add Currency or a User
 ```
 api.add_currency(currency, amount, username)
 ```
@@ -72,7 +72,7 @@ currency = The currency name. Must be exactly how it is spelled in Firebot, to i
 amount = The amount that you want to add to that currency <br>
 username = The username you want to add it to <br>
 
-### Subtract Currency
+### Subtract Currency for a User
 ```
 api.subtract_currency(currency, amount, username)
 ```
@@ -80,7 +80,7 @@ currency = The currency name. Must be exactly how it is spelled in Firebot, to i
 amount = The amount that you want to add to that currency <br>
 username = The username you want to add it to <br>
 
-### Set Currency
+### Set Currency for a User
 ```
 api.set_currency(currency, amount, username)
 ```
@@ -88,22 +88,29 @@ currency = The currency name. Must be exactly how it is spelled in Firebot, to i
 amount = The amount that you want to add to that currency <br>
 username = The username you want to add it to <br>
 
-### Celebration
+### Trigger a Celebration
 ```
 api.celebration(celebrationtype, celebrationtime)
 ```
 celebrationtype = This is either Fireworks or Confetti <br>
 celebrationtime = The length that you want the celebration to play <br>
 
-### Chat Feed Alert
+### Send Chat Feed Alert
 ```
 api.chat_feed_alert("Your Message Here")
 ```
 Sends a message to your chat feed alert
 
-### Set Count
+### Set Counter Value
 ```
 api.set_counter(countername, value)
 ```
 countername = The counter that you want to set the value of. Must be spelled exactly how it is in Firebot, to include caps
 value = The value you want to set the counter to
+
+### Increment A Counter Value
+```
+api.increment_counter(countername, value)
+```
+countername = The counter that you want to set the value of. Must be spelled exactly how it is in Firebot, to include caps
+value = The value you want to incremebt the counter by

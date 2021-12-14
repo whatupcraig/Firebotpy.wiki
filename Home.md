@@ -29,3 +29,10 @@ This will send a message in your chat from your bot account
 api.streamer_chat("Your message here")
 ```
 This will send a message in your chat from your streamer account
+
+### Send a whisper message from your chatbot
+```
+api.whisper_chatbot(username, chatmessage)
+```
+username = The username you want to send a message to
+chatmessage= The message you want to send
